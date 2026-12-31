@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import type Product from '../types/product';
 import { useCart } from '../context/CartContext';
 
@@ -21,9 +22,11 @@ export default function ProductCard({ product }: { product: Product }) {
           <button type="button" onClick={addItem} className="AddtoCartButton">
             Add to cart
           </button>
-          <button type='button' className='MoreInfoButton'>More Info...</button> 
+          <Link href={`/product/${product.id}`} className="MoreInfoButton">
+            More Info...
+          </Link>
         </div>
       </div>
     </article>
-  ); //onClick bnana baki hai abhi--> moreInfo me
+  ); 
 }
