@@ -62,7 +62,7 @@ export default async function ProductDetailPage({
           <p style={{ color: '#666' }}>Category: {product.category}</p>
           <h3>${product.price.toFixed(2)}</h3>
           <p>{product.description}</p>
-          <AddToCartButton />
+          <AddToCartButton product={product} />
         </div>
       </div>
     </section>

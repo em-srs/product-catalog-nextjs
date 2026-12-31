@@ -155,6 +155,30 @@ body {
   white-space: nowrap;
   cursor: pointer;
 }
+
+.cart-quantity-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #9ca3af;
+}
+
+.cart-quantity-control button {
+  min-width: 32px;
+  border: 0;
+  padding: 7px 9px;
+  color: #030712;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart-quantity-control span {
+  min-width: 28px;
+  text-align: center;
+  font-size: 13px;
+}
+
 .MoreInfoButton {
   border: 1px solid #9ca3af;
   padding: 8px 10px;

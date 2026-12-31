@@ -1,17 +1,8 @@
 'use client';
 
-import { useCart } from '@/app/context/CartContext';
+import type Product from '@/app/types/product';
+import CartQuantityControl from '@/app/components/CartQuantityControl';
 
-export default function AddToCartButton() {
-  const { addItem } = useCart();
-
-  return (
-    <button
-      type="button"
-      onClick={addItem}
-      style={{ padding: '10px 20px', marginTop: '12px' }}
-    >
-      Add to cart
-    </button>
-  );
+export default function AddToCartButton({ product }: { product: Product }) {
+  return <CartQuantityControl product={product} />;
 }
