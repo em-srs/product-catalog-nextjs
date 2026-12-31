@@ -6,9 +6,11 @@ import type Product from '../types/product';
 import type { CartItem } from '../types/product';
 
 interface CartContextValue {
+  items: CartItem[];
   itemCount: number;
   addItem: (product: Product) => void;
   removeItem: (productId: number) => void;
+  clearItems: () => void;
   getItemQuantity: (productId: number) => number;
 }
 
@@ -41,13 +43,15 @@ export function CartProvider({ children }: { children: ReactNode }) {
     );
   };
 
+  const clearItems = () => setItems([]);
+
   const getItemQuantity = (productId: number) =>
     items.find((item) => item.id === productId)?.qty ?? 0;
   const itemCount = items.reduce((total, item) => total + item.qty, 0);
 
   return (
     <CartContext.Provider
-      value={{ itemCount, addItem, removeItem, getItemQuantity }}
+      value={{ items, itemCount, addItem, removeItem, clearItems, getItemQuantity }}
     >
       {children}
     </CartContext.Provider>
