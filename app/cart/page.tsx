@@ -14,15 +14,14 @@ export default function CheckoutPage() {
     clearItems();
     setOrderComplete(true);
   }
- 
-  
+
   if (orderComplete) {
     return (
       <section className="checkout-page checkout-success" aria-live="polite">
         <h2>Order successful!</h2>
         {/* <p>Your cart is now empty.</p> */}
         <Link
-          href="/"
+          href="/products-page"
           className="checkout-catalog-button"
           onClick={() => setOrderComplete(false)}
         >
@@ -36,13 +35,13 @@ export default function CheckoutPage() {
     <section className="checkout-page">
       <div className="checkout-heading">
         <h2 className="page-title">Your cart</h2>
-        <Link href="/" className="checkout-back-link">Continue shopping</Link>
+        <Link href="/products-page" className="checkout-back-link">Continue shopping</Link>
       </div>
 
       {items.length === 0 ? (
         <div className="checkout-empty">
           <p>Your cart is empty.</p>
-          <Link href="/" className="checkout-back-link">Browse products</Link>
+          <Link href="/products-page" className="checkout-back-link">Browse products</Link>
         </div>
       ) : (
         <>

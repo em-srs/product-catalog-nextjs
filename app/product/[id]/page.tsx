@@ -30,7 +30,7 @@ export default async function ProductDetailPage({
   return (
     <section>
       <Link
-        href="/"
+        href="/products-page"
         style={{
           display: 'inline-block',
           marginBottom: '20px',
