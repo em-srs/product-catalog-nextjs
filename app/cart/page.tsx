@@ -14,7 +14,8 @@ export default function CheckoutPage() {
     clearItems();
     setOrderComplete(true);
   }
-
+ 
+  
   if (orderComplete) {
     return (
       <section className="checkout-page checkout-success" aria-live="polite">

@@ -49,6 +49,8 @@ export default async function ProductDetailPage({
           flexWrap: 'wrap',
         }}
       >
+
+        
         <Image
           src={product.thumbnail}
           alt={product.title}

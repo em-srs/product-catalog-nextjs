@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description: 'Browse products and manage your cart',
 };
 
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {

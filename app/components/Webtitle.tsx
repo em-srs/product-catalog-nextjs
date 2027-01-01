@@ -6,6 +6,9 @@ import Link from 'next/link';
 export default function TitleBar() {
   const { itemCount } = useCart();
 
+
+
+  
   return (
     <header className="Webtitle">
       <div className="title-bar-content">

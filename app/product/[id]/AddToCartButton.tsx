@@ -1,5 +1,6 @@
 'use client';
 
+
 import type Product from '@/app/types/product';
 import CartQuantityControl from '@/app/components/CartQuantityControl';
 

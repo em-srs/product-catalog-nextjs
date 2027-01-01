@@ -22,6 +22,7 @@ export default function ProductCard({ product }: { product: Product }) {
             More Info...
           </Link>
         </div>
+        
       </div>
     </article>
   ); 

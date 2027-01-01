@@ -22,6 +22,9 @@ export default function ProductSearch({ products }: { products: Product[] }) {
           placeholder="Search products by name"
         />
       </div>
+
+
+      
       <div className="product-grid">
         {filteredProducts.map((product) => (
           <ProductCard key={product.id} product={product} />
