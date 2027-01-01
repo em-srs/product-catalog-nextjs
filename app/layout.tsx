@@ -1,24 +1,11 @@
-import type { Metadata } from 'next';
-import { CartProvider } from './context/CartContext';
-import TitleBar from './components/Webtitle';
 import './globals.css';
+import StoreProvider from './store/StoreProvider';
 
-export const metadata: Metadata = {
-  title: 'Product Catalog',
-  description: 'Browse products and manage your cart',
-};
-
-
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
-        <CartProvider>
-          <TitleBar />
-          <main className="MainLayout">{children}</main>
-        </CartProvider>
+        <StoreProvider>{children}</StoreProvider>
       </body>
     </html>
   );
