@@ -24,7 +24,6 @@ export default function ProductSearch({ products }: { products: Product[] }) {
       </div>
 
 
-      
       <div className="grid">
         {filteredProducts.map((product) => (
           <ProductCard key={product.id} product={product} />

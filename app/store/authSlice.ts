@@ -20,7 +20,7 @@ const initialState: AuthState = {
 const authSlice = createSlice({
   name: 'auth',
   initialState,
-  reducers: {
+  reducers: { //actions--> 3 of the reducers defined here
     registerUser: (state, action: PayloadAction<User>) => {
       state.users.push(action.payload);
       state.currentUser = action.payload;
