@@ -21,7 +21,7 @@ export default function CartQuantityControl({ product }: { product: Product }) {
 
   return (
     <div
-      className="cart-quantity-control"
+      className="quantity"
       role="group"
       aria-label={`${product.title} quantity`}
     >

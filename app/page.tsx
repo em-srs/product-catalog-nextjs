@@ -55,37 +55,37 @@ export default function LoginPage() {
   if (currentUser) return null;
 
   return (
-    <div className="auth-container">
-      <form onSubmit={handleSubmit(onSubmit)} className="auth-card">
+    <div className="auth-page">
+      <form onSubmit={handleSubmit(onSubmit)} className="auth-box">
         <h1 className="auth-title">Login</h1>
 
         <div className="form-group">
-          <label className="form-label">Email or Username</label>
+          <label className="label">Email or Username</label>
           <input
             type="text"
             placeholder="Enter email or username"
             {...register('identifier')}
-            className="form-input"
+            className="input"
           />
           {errors.identifier && (
-            <p className="error-text">{errors.identifier.message}</p>
+            <p className="error">{errors.identifier.message}</p>
           )}
         </div>
 
         <div className="form-group">
-          <label className="form-label">Password</label>
+          <label className="label">Password</label>
           <input
             type="password"
             placeholder="Enter password"
             {...register('password')}
-            className="form-input"
+            className="input"
           />
           {errors.password && (
-            <p className="error-text">{errors.password.message}</p>
+            <p className="error">{errors.password.message}</p>
           )}
         </div>
 
-        <button type="submit" className="btn btn-primary btn-full">
+        <button type="submit" className="button button-primary button-full">
           Login
         </button>
 

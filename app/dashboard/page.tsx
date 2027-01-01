@@ -28,37 +28,37 @@ export default function DashboardPage() {
 
   if (!currentUser) {
     return (
-      <div className="auth-container">
+      <div className="auth-page">
         <p>Checking authentication...</p>
       </div>
     );
   }
 
   return (
-    <div className="auth-container">
-      <div className="auth-card">
+    <div className="auth-page">
+      <div className="auth-box">
         <h1 className="auth-title">Dashboard</h1>
 
-        <p className="welcome-banner">
+        <p className="welcome">
           Welcome {currentUser.username}, You can browse our product catalog.
         </p>
 
-        <div className="info-group">
+        <div className="info">
           <span className="info-label">Username</span>
           <p className="info-value">{currentUser.username}</p>
         </div>
 
-        <div className="info-group">
+        <div className="info">
           <span className="info-label">Email</span>
           <p className="info-value">{currentUser.email}</p>
         </div>
 
-        <div className="button-group">
-          <Link href="/products-page" className="btn btn-primary">
+        <div className="button-row">
+          <Link href="/products-page" className="button button-primary">
             Back to Product Catalog
           </Link>
 
-          <button onClick={handleLogout} className="btn btn-danger">
+          <button onClick={handleLogout} className="button button-danger">
             Logout
           </button>
         </div>

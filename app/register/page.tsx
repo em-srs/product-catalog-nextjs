@@ -54,7 +54,7 @@ export default function RegisterPage() {
     }
 
     const newUser = {
-      id: Date.now().toString(),
+      id: crypto.randomUUID(),
       email: data.email.trim(),
       username: data.username.trim(),
       password: data.password,
@@ -68,63 +68,63 @@ export default function RegisterPage() {
   if (currentUser) return null;
 
   return (
-    <div className="auth-container">
-      <form onSubmit={handleSubmit(onSubmit)} className="auth-card">
+    <div className="auth-page">
+      <form onSubmit={handleSubmit(onSubmit)} className="auth-box">
         <h1 className="auth-title">Create Account</h1>
 
         <div className="form-group">
-          <label className="form-label">Email</label>
+          <label className="label">Email</label>
           <input
             type="email"
             placeholder="you@example.com"
             {...register('email')}
-            className="form-input"
+            className="input"
           />
           {errors.email && (
-            <p className="error-text">{errors.email.message}</p>
+            <p className="error">{errors.email.message}</p>
           )}
         </div>
 
         <div className="form-group">
-          <label className="form-label">Username</label>
+          <label className="label">Username</label>
           <input
             type="text"
             placeholder="Choose a unique username"
             {...register('username')}
-            className="form-input"
+            className="input"
           />
           {errors.username && (
-            <p className="error-text">{errors.username.message}</p>
+            <p className="error">{errors.username.message}</p>
           )}
         </div>
 
         <div className="form-group">
-          <label className="form-label">Password</label>
+          <label className="label">Password</label>
           <input
             type="password"
             placeholder="Minimum 6 characters"
             {...register('password')}
-            className="form-input"
+            className="input"
           />
           {errors.password && (
-            <p className="error-text">{errors.password.message}</p>
+            <p className="error">{errors.password.message}</p>
           )}
         </div>
 
         <div className="form-group">
-          <label className="form-label">Confirm Password</label>
+          <label className="label">Confirm Password</label>
           <input
             type="password"
             placeholder="Re-enter password"
             {...register('confirmPassword')}
-            className="form-input"
+            className="input"
           />
           {errors.confirmPassword && (
-            <p className="error-text">{errors.confirmPassword.message}</p>
+            <p className="error">{errors.confirmPassword.message}</p>
           )}
         </div>
 
-        <button type="submit" className="btn btn-primary btn-full">
+        <button type="submit" className="button button-primary button-full">
           Submit
         </button>
 

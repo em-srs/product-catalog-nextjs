@@ -11,7 +11,7 @@ export default function TitleBar() {
   
   return (
     <header className="Webtitle">
-      <div className="title-bar-content">
+      <div className="title-content">
         <h1 className="title-name">Zen Catalog</h1>
         <Link href="/cart" className="CartButton" aria-label={`Cart with ${itemCount} items`}>
           Cart: {itemCount}

@@ -17,12 +17,12 @@ export default function CheckoutPage() {
 
   if (orderComplete) {
     return (
-      <section className="checkout-page checkout-success" aria-live="polite">
+      <section className="cart-page success" aria-live="polite">
         <h2>Order successful!</h2>
         {/* <p>Your cart is now empty.</p> */}
         <Link
           href="/products-page"
-          className="checkout-catalog-button"
+          className="checkout-button"
           onClick={() => setOrderComplete(false)}
         >
           Browse catalog again
@@ -32,27 +32,27 @@ export default function CheckoutPage() {
   }
 
   return (
-    <section className="checkout-page">
-      <div className="checkout-heading">
+    <section className="cart-page">
+      <div className="cart-heading">
         <h2 className="page-title">Your cart</h2>
-        <Link href="/products-page" className="checkout-back-link">Continue shopping</Link>
+        <Link href="/products-page" className="back-link">Continue shopping</Link>
       </div>
 
       {items.length === 0 ? (
-        <div className="checkout-empty">
+        <div className="empty">
           <p>Your cart is empty.</p>
-          <Link href="/products-page" className="checkout-back-link">Browse products</Link>
+          <Link href="/products-page" className="back-link">Browse products</Link>
         </div>
       ) : (
         <>
-          <ul className="checkout-items">
+          <ul className="items">
             {items.map((item) => (
-              <li key={item.id} className="checkout-item">
-                <div className="checkout-item-image">
+              <li key={item.id} className="item">
+                <div className="item-image">
                   <Image src={item.thumbnail} alt="" fill sizes="72px" />
                 </div>
-                <p className="checkout-item-title">{item.title}</p>
-                <div className="checkout-item-quantity">
+                <p className="item-name">{item.title}</p>
+                <div className="item-quantity">
                   <span>Quantity</span>
                   <CartQuantityControl product={item} />
                 </div>
@@ -61,7 +61,7 @@ export default function CheckoutPage() {
           </ul>
           <button
             type="button"
-            className="checkout-catalog-button checkout-submit-button"
+            className="checkout-button submit-button"
             onClick={handleCheckout}
           >
             Checkout

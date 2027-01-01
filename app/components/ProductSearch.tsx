@@ -12,7 +12,7 @@ export default function ProductSearch({ products }: { products: Product[] }) {
 
   return (
     <>
-      <div className="product-search">
+      <div className="search">
         <label htmlFor="product-search" className="visually-hidden">Search products by name</label>
         <input
           id="product-search"
@@ -25,7 +25,7 @@ export default function ProductSearch({ products }: { products: Product[] }) {
 
 
       
-      <div className="product-grid">
+      <div className="grid">
         {filteredProducts.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
